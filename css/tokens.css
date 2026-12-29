@@ -1,0 +1,19 @@
+/* THE GLASS: every value on the site comes from here. Nothing is styled outside these tokens. */
+:root{
+  /* Color */
+  --paper:#EEEDE8; --ink:#000; --signal:#FF3B1F; --mute:#66665F; --on-signal:#000; --select-ink:#fff; --line:#000;
+  /* Type */
+  --f-display:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --f-text:"Public Sans","Helvetica Neue",Arial,sans-serif;
+  --t-0:clamp(1rem,.95rem + .25vw,1.125rem);      /* body */
+  --t-1:clamp(1.25rem,1.1rem + .6vw,1.5rem);      /* lead */
+  --t-2:clamp(1.75rem,1.4rem + 1.6vw,2.75rem);    /* h3 */
+  --t-3:clamp(2.5rem,1.8rem + 3.5vw,5rem);        /* h2 */
+  --t-4:clamp(3.25rem,1.5rem + 9.5vw,11rem);      /* hero */
+  /* Space: 8pt scale */
+  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s6:48px; --s8:64px; --s12:96px; --s16:128px;
+  /* Grid */
+  --cols:12; --gutter:var(--s3); --margin:clamp(20px,4vw,64px); --max:1600px;
+  /* Motion */
+  --ease:cubic-bezier(.2,.7,.1,1); --fast:160ms; --slow:420ms;
+}
